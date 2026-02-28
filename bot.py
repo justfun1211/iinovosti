@@ -46,7 +46,7 @@ class NewsBot:
 
             await update.message.reply_text(
                 text=summary,
-                parse_mode="Markdown",
+                parse_mode="HTML",
                 disable_web_page_preview=True
             )
             logger.info("Ручной дайджест успешно отправлен пользователю.")
